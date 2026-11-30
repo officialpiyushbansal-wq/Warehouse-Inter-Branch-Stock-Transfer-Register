@@ -12,6 +12,3 @@ quantity, transfer limit and available stock.
 Friend Functions, Static Members, Classes & Objects, Constructors,
 Exception Handling, Array of Objects
 
-## How to run
-g++ P35_Warehouse_Stock_Transfer.cpp -o main
-./main
