@@ -22,4 +22,4 @@ g++ P35_Warehouse_Stock_Transfer.cpp -o warehouse
 ```
 
 ## Author
-**Piyush Bansal** (`25EACCA081`) — B.Tech (AI & DS), Arya College Main Campus, Jaipur
+**Piyush Bansal** (`25EACCA081`) — B.Tech (CS-AI), Arya College of Engineering Main Campus, Jaipur
